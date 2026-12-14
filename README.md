@@ -1,6 +1,6 @@
 # Swift Discord Verify
 
-Ed25519 signature verification for custom [Discord interaction endpoints](https://docs.discord.com/developers/interactions/overview#configuring-an-interactions-endpoint-url), with a Vapor middleware.
+Ed25519 signature verification for custom [Discord interaction endpoints](https://docs.discord.com/developers/interactions/overview#configuring-an-interactions-endpoint-url), with a [Vapor](https://github.com/vapor/vapor) middleware.
 
 Discord signs `timestamp + body` using Ed25519 and sends the hex-encoded signature in `X-Signature-Ed25519` and the timestamp in `X-Signature-Timestamp` headers in each interaction.
 
